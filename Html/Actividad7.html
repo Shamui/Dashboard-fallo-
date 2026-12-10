@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+      <form action="index.html" method="post" target="_blank">
+
+        <fieldset>
+
+            <legend>Registrate</legend>
+
+                <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="" placeholder="Introduce tu nombre" required>
+                <br>
+
+                <label for="correo">Email:</label>
+                    <input type="email" name="correo" id="" placeholder="Introduce tu correo">
+                <br>
+
+                
+                <label for="nacimiento">Fecha de Nacimiento:</label>
+                    <input type="date" name="nacimiento" id="" required>
+                <br>
+
+                <label for="destino">Destino de viaje:</label>
+                    <select name="destino" required>
+                        <option value="Roma">Roma</option>
+                        <option value="Paris">París</option>
+                        <option value="Gran_Canaria">Gran Canaria</option>
+                        <option value="Londres">Londres</option>
+                    </select>
+                <br>
+
+                <h2>Lugar de alojamiento</h2>
+                <label for="hotel">Hotel</label>
+                    <input type="radio" name="alojamiento" id="" value="hotel" required>
+                
+                    <label for="apartamento"></label>
+                        <input type="radio" name="alojamiento" id="" value="apartamento" required>
+                    <label for="apartamento"></label>   
+                        <input type="radio" name="alojamiento" id="" value="casa" required>
+                        <label for="casa"></label>
+                <br>
+
+                <label for="acompanante">Vienes con algún acompañante:</label>
+                    <input type="checkbox" name="acompanante" id="">
+                <br>
+
+                <label for="maleta">Indique el color de su maleta</label>
+                    <input type="color" name="maleta" id="">
+                <br>
+
+                <label for="salida">Hora preferida de salida:</label>
+                    <input type="time" name="salida" id="">
+                <br>
+
+                <label for="autorizacion">Adjunte una autorización de su viaje</label>
+                    <input type="file" name="autorizacion" id="">
+                <br>
+
+                <label for="comentario">Indique algún problema o requisito extra que necesite</label>
+                    <input type="text" name="comentario" id=""> <textarea name="" id="" rows="10px" cols="10px"></textarea>
+
+        </fieldset>
+
+        <input type="submit" value="Registrate">
+        <input type="reset" value="Limpiar">
+        
+    </form>
+</body>
+
+</html>

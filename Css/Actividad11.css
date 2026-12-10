@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(246, 246, 197);
+
+}
+
+div {
+    background-color: white;
+    border: 2px solid;
+    width: 400px;
+
+}
+
+h1 {
+    color: darkred;
+
+}

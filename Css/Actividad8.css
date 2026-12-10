@@ -1,0 +1,35 @@
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(69, 127, 233)
+}
+
+.p-1 {
+    color: grey;
+    font-size: 16px;
+}
+
+.p-2 {
+    color: green;
+    font-style: italic;
+}
+
+.akaya-kanadaka-regular {
+  font-family: "Akaya Kanadaka", system-ui;
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}

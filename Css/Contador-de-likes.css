@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background-color: #fce4ec;
+    text-align: center;
+}
+
+.contenedor {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    color: #333;
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+#contador {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e91e63;
+}
+
+#estado {
+    color: grey;
+}
